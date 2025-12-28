@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "title": "Introducción a React",
+    "image": "https://via.placeholder.com/400x200?text=React",
+    "summary": "Conceptos básicos y primeras prácticas con React.",
+    "content": "React es una biblioteca de JavaScript para construir interfaces de usuario. En este artículo veremos componentes, props y estado, y cómo componer una app simple.",
+    "tags": ["react", "javascript", "frontend"],
+    "date": "2025-12-01"
+  },
+  {
+    "id": "2",
+    "title": "Guía de Vite",
+    "image": "https://via.placeholder.com/400x200?text=Vite",
+    "summary": "Configurar y optimizar proyectos con Vite.",
+    "content": "Vite es una herramienta de construcción rápida que aprovecha ESM. Cubrimos configuración, plugins y trucos para desarrollo rápido.",
+    "tags": ["vite", "build"],
+    "date": "2025-11-21"
+  },
+  {
+    "id": "3",
+    "title": "Paginación en el Frontend",
+    "image": "https://via.placeholder.com/400x200?text=Paginacion",
+    "summary": "Patrones de paginado: cliente vs servidor.",
+    "content": "La paginación mejora la UX y performance. Veremos estrategias para paginado en cliente y servidor, y ejemplos en React.",
+    "tags": ["pagination", "ux"],
+    "date": "2025-10-30"
+  },
+  {
+    "id": "4",
+    "title": "Accesibilidad en Aplicaciones Web",
+    "image": "https://via.placeholder.com/400x200?text=Accesibilidad",
+    "summary": "Buenas prácticas para hacer tus apps accesibles.",
+    "content": "Exploramos ARIA, navegación por teclado y contrastes de color, con ejemplos prácticos y herramientas de testing.",
+    "tags": ["a11y", "best-practices"],
+    "date": "2025-09-15"
+  },
+  {
+    "id": "5",
+    "title": "Testing con Jest",
+    "image": "https://via.placeholder.com/400x200?text=Jest",
+    "summary": "Cómo escribir tests confiables en JavaScript.",
+    "content": "Jest es un framework de testing con utilidades para mocks y snapshots. Mostramos cómo estructurar tests y ejemplos comunes.",
+    "tags": ["testing", "jest"],
+    "date": "2025-08-09"
+  },
+  {
+    "id": "6",
+    "title": "State Management Básico",
+    "image": "https://via.placeholder.com/400x200?text=State",
+    "summary": "Comparación simple entre Context API y librerías externas.",
+    "content": "Cuando usar Context para estado global y cuando optar por Redux o Zustand según la complejidad y escalabilidad del proyecto.",
+    "tags": ["state", "redux", "context"],
+    "date": "2025-07-04"
+  },
+  {
+    "id": "7",
+    "title": "Optimización de Performance",
+    "image": "https://via.placeholder.com/400x200?text=Perf",
+    "summary": "Técnicas para mejorar tiempos de carga y FPS.",
+    "content": "Analizaremos lazy loading, memoization y técnicas de código splitting para optimizar tu app React.",
+    "tags": ["performance"],
+    "date": "2025-06-18"
+  },
+  {
+    "id": "8",
+    "title": "CSS Moderno",
+    "image": "https://via.placeholder.com/400x200?text=CSS",
+    "summary": "Nuevas funcionalidades de CSS y layout moderno.",
+    "content": "Desde Grid y Flex hasta variables y funciones modernas de CSS, y cómo organizarlas en tu proyecto.",
+    "tags": ["css", "design"],
+    "date": "2025-05-05"
+  },
+  {
+    "id": "9",
+    "title": "Acceso a APIs",
+    "image": "https://via.placeholder.com/400x200?text=APIs",
+    "summary": "Fetch vs Axios y manejo de errores.",
+    "content": "Patrones para llamadas HTTP, cancelación de peticiones y reintentos. Ejemplos con fetch y axios.",
+    "tags": ["api", "fetch"],
+    "date": "2025-04-22"
+  },
+  {
+    "id": "10",
+    "title": "Microfrontends",
+    "image": "https://via.placeholder.com/400x200?text=Microfrontends",
+    "summary": "Arquitectura para equipos grandes.",
+    "content": "Cómo dividir una aplicación en microfrontends, integración y despliegue continuo entre equipos.",
+    "tags": ["architecture"],
+    "date": "2025-03-12"
+  },
+  {
+    "id": "11",
+    "title": "Hooks Personalizados",
+    "image": "https://via.placeholder.com/400x200?text=Hooks",
+    "summary": "Crear y reutilizar hooks en tu app.",
+    "content": "Patrones para encapsular lógica con hooks personalizados y ejemplos comunes: fetch, forms, debounce.",
+    "tags": ["hooks"],
+    "date": "2025-02-08"
+  },
+  {
+    "id": "12",
+    "title": "Despliegue con Netlify",
+    "image": "https://via.placeholder.com/400x200?text=Netlify",
+    "summary": "Flujo de CI/CD y configuración de dominio.",
+    "content": "Configurar Netlify para deploy automatizado desde el repo, variables de entorno y redirecciones.",
+    "tags": ["deploy"],
+    "date": "2025-01-20"
+  }
+]
