@@ -1,13 +1,19 @@
-import React from 'react'
+import React, { useMemo, memo } from 'react'
 import '../styles/Pagination.css'
 
-export default function Pagination({ currentPage, totalPages, onPageChange }) {
-  const pages = []
-  for (let i = 1; i <= totalPages; i++) pages.push(i)
+function Pagination({ currentPage, totalPages, onPageChange }) {
+  const pages = useMemo(() => {
+    const result = []
+    for (let i = 1; i <= totalPages; i++) result.push(i)
+    return result
+  }, [totalPages])
+
+  const handlePrev = () => onPageChange(Math.max(1, currentPage - 1))
+  const handleNext = () => onPageChange(Math.min(totalPages, currentPage + 1))
 
   return (
     <nav className="pagination">
-      <button onClick={() => onPageChange(Math.max(1, currentPage - 1))} disabled={currentPage === 1}>
+      <button onClick={handlePrev} disabled={currentPage === 1}>
         Prev
       </button>
 
@@ -21,9 +27,11 @@ export default function Pagination({ currentPage, totalPages, onPageChange }) {
         </button>
       ))}
 
-      <button onClick={() => onPageChange(Math.min(totalPages, currentPage + 1))} disabled={currentPage === totalPages}>
+      <button onClick={handleNext} disabled={currentPage === totalPages}>
         Next
       </button>
     </nav>
   )
 }
+
+export default memo(Pagination)
