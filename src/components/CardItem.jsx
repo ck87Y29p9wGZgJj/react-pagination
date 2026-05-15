@@ -1,11 +1,11 @@
-import React from 'react'
+import React, { memo } from 'react'
 import { Link } from 'react-router-dom'
 import '../styles/CardItem.css'
 
-export default function CardItem({ item }) {
+function CardItem({ item }) {
   return (
     <article className="card">
-      <img className="card-image" src={item.image} alt={item.title} />
+      <img className="card-image" src={item.image} alt={item.title} loading="lazy" />
       <div className="card-body">
         <h3 className="card-title">{item.title}</h3>
         <p className="card-summary">{item.summary}</p>
@@ -17,3 +17,5 @@ export default function CardItem({ item }) {
     </article>
   )
 }
+
+export default memo(CardItem)
